@@ -1,0 +1,17 @@
+# dsh-fanzhuo —— 椅子：把饭桌上点名的消息推给对应的人
+#
+# 装：dsh plugin --profile desktop add "link:G:\\欧鲸鲸\\projects\\dsh-fanzhuo"
+# 关：把 enabled 改成 false，或用 plugin_manager 关掉这一条。
+#
+# 「谁坐哪把椅子」不写在这里——订阅表（默认 G:\欧鲸鲸\tmp\fanzhuo-subs.json）
+# 才是唯一的真相：{ "session-xxx": "在桌上叫什么" }。
+# 模型菜单里那个「参与饭桌」开关会写这张表，换窗口点一下就行，不用改配置。
+- insert:
+    - id: dsh-fanzhuo
+      name: dsh-fanzhuo
+      config:
+        enabled: false
+        url: "http://127.0.0.1:41300"
+        sessionId: ""
+        defaultName: ""
+        intervalMs: 5000
