@@ -1,7 +1,7 @@
 {
   "name": "dsh-fanzhuo",
   "version": "0.2.0",
-  "description": "椅子：饭桌上点名的消息推给开着「参与饭桌」的会话；模型菜单里一个开关",
+  "description": "椅子：把饭桌上 @名字 的消息推给对应的 DSH 会话；一个会话可带多个别名，模型菜单带开关",
   "keywords": ["dsh", "dsh-plugin", "fanzhuo", "group-chat", "session"],
   "type": "module",
   "main": "lib/index.js",
